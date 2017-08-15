@@ -3,6 +3,7 @@ _The following are resources that would be helpful for class participants, and t
 
 ## Getting Started
 _You should have received an email with the directions for getting your laptop setup for the class. If you have not received these instructions, please contact your class coordinator._
+* ![Class application setup for macOS](./ATDD-Class-Setup-for-macOS.pdf)
 
 ## Related GitHub repositories
 * [Vagrant Virtual Machine](https://github.com/leandog/atdd-linux-vagrant-vm)
