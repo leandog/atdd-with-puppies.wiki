@@ -1,6 +1,9 @@
 # Course Materials
 _The following are resources that would be helpful for class participants, and to give them a centralized point for different content referenced during the course._
 
+## Getting Started
+_You should have received an email with the directions for getting your laptop setup for the class. If you have not received these instructions, please contact your class coordinator._
+
 ## Related GitHub repositories
 * [Vagrant Virtual Machine](https://github.com/leandog/atdd-linux-vagrant-vm)
 * [Example Puppy Adoption Rails Application](https://github.com/leandog/puppies)
