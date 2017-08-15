@@ -1,0 +1,25 @@
+# Course Materials
+_The following are resources that would be helpful for class participants, and to give them a centralized point for different content referenced during the course._
+
+## Related GitHub repositories
+* [Vagrant Virtual Machine](https://github.com/leandog/atdd-linux-vagrant-vm)
+* [Example Puppy Adoption Rails Application](https://github.com/leandog/puppies)
+* [Starting Features & Scenarios for Web Test Automation Class](https://github.com/leandog/atdd-with-puppies)
+
+## Tools used in the class
+* [VirtualBox](https://www.virtualbox.org/)
+* [Vagrant](https://www.vagrantup.com/)
+* [JetBrains RubyMine](https://www.jetbrains.com/ruby/)
+* [Cucumber](https://cucumber.io/)
+* [Watir](http://watir.com/)
+* [RSpec](http://rspec.info/)
+
+## Cheat Sheets
+* [Ruby Cheat Sheet](https://github.com/watir/watir_meta/wiki/Cheat-Sheet-for-Ruby)
+* [Watir Cheat Sheet](https://awetest.zendesk.com/hc/en-us/articles/201883796-Watir-Webdriver-Cheatsheet)
+* [PageObject Cheat Sheet](https://github.com/cheezy/page-object/wiki/Get-me-started-right-now!)
+* [Cucumber Wiki](https://github.com/cucumber/cucumber/wiki/A-Table-Of-Content)
+* [RSpec Cheat Sheet](https://www.anchor.com.au/wp-content/uploads/rspec_cheatsheet_attributed.pdf)
+
+## Videos
+* [Debugging Ruby in Rubymine](https://www.youtube.com/watch?v=jOLMEam7Hlw)
