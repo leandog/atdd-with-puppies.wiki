@@ -1,4 +1,3 @@
-# Course Materials
 _The following are resources that would be helpful for class participants, and to give them a centralized point for different content referenced during the course._
 
 ## Getting Started
