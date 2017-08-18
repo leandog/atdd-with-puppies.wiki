@@ -26,3 +26,7 @@ _You should have received an email with the directions for getting your laptop s
 
 ## Videos
 * [Debugging Ruby in Rubymine](https://www.youtube.com/watch?v=jOLMEam7Hlw)
+
+## Rubymine Help
+* [Ruby Run/Debug Configuration](https://www.jetbrains.com/help/ruby/run-debug-configuration-ruby.html)
+* [Cucumber Rub/Debug Configuration](https://www.jetbrains.com/help/ruby/run-debug-configuration-cucumber.html)
