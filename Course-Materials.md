@@ -29,4 +29,4 @@ _You should have received an email with the directions for getting your laptop s
 
 ## Rubymine Help
 * [Ruby Run/Debug Configuration](https://www.jetbrains.com/help/ruby/run-debug-configuration-ruby.html)
-* [Cucumber Rub/Debug Configuration](https://www.jetbrains.com/help/ruby/run-debug-configuration-cucumber.html)
+* [Cucumber Run/Debug Configuration](https://www.jetbrains.com/help/ruby/run-debug-configuration-cucumber.html)
