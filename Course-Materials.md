@@ -10,7 +10,7 @@ _You should have received an email with the directions for getting your laptop s
 * [Starting Features & Scenarios for Web Test Automation Class](https://github.com/leandog/atdd-with-puppies)
 
 ## Tools used in the class
-* [VirtualBox](https://www.virtualbox.org/)
+* [VirtualBox](https://www.virtualbox.org/) - _( We use version 5.x for the class! )_
 * [Vagrant](https://www.vagrantup.com/)
 * [JetBrains RubyMine](https://www.jetbrains.com/ruby/)
 * [Cucumber](https://cucumber.io/)
